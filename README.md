@@ -52,5 +52,11 @@ Set `LLM\_API\_KEY`, `LLM\_MODEL`, and `LLM\_BASE\_URL` (leave `LLM\_BASE\_URL` 
 * `check\_refund\_eligibility(order\_id)` - checks refund rules (doesn't issue a refund)
 * `escalate\_to\_human(reason)` - simulated handoff for unclear or risky tickets
 
-Refund rules: duplicate charges and lost parcels qualify; delivered orders qualify within 30 days; undelivered, failed-payment, and older orders don't. The loop stops after `MAX\_TOOL\_ROUNDS` (default `5`) and falls back to a generic reply.
+Refund rules: duplicate charges and lost parcels qualify; delivered orders qualify within 30 days; undelivered, failed-payment, and older orders don't. The loop ## Internship
+
+This project was built during the remote [AI engineer internship](https://www.skill-me-intern.in/internships/ai-engineer?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe AI engineer internship](https://img.shields.io/static/v1?label=SkillMe&message=AI%20engineer%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=3741)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=3741stops after `MAX\_TOOL\_ROUNDS` (default `5`) and falls back to a generic reply.
 
