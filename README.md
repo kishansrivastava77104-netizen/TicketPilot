@@ -1,4 +1,4 @@
-# TicketPilot 🎫
+# TicketPilot 
 
 **AI-Powered Support Ticket Triage Agent**
 
@@ -6,7 +6,7 @@ TicketPilot is a Python-based CLI application that uses an OpenAI-compatible too
 
 It reads support tickets from `tickets.json`, classifies them into categories, calls relevant tools to gather order and refund information, and generates helpful customer support replies.
 
-## 🚀 Features
+##  Features
 
 - Automated support ticket analysis
 - AI-powered tool calling
@@ -19,7 +19,7 @@ It reads support tickets from `tickets.json`, classifies them into categories, c
 - Batch processing of multiple support tickets
 - Offline unit testing with a fake client
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 TicketPilot/
@@ -37,7 +37,7 @@ TicketPilot/
     └── test_offline.py
 ```
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Large Language Models (LLMs)
@@ -47,7 +47,7 @@ TicketPilot/
 - Environment Variables
 - Unit Testing
 
-## ⚙️ Setup and Installation
+## Setup and Installation
 
 Clone the repository:
 
@@ -89,7 +89,7 @@ LLM_BASE_URL=
 
 Use your own API credentials. Never upload your actual `.env` file or API key to GitHub.
 
-## ▶️ Run the Project
+##  Run the Project
 
 Run all sample tickets:
 
@@ -103,7 +103,7 @@ Run a specific ticket:
 .\.venv\Scripts\python.exe main.py TKT-003
 ```
 
-## 🔧 Available Tools
+##  Available Tools
 
 | Tool | Description |
 |---|---|
@@ -117,7 +117,7 @@ Run a specific ticket:
 - Delivered orders qualify within 30 days.
 - Undelivered, failed-payment, and older orders do not qualify.
 
-## 🔄 Multi-Round Tool-Calling Workflow
+## Multi-Round Tool-Calling Workflow
 
 TicketPilot uses a multi-round tool-calling loop:
 
@@ -129,7 +129,7 @@ TicketPilot uses a multi-round tool-calling loop:
 
 A configurable safety limit (`MAX_TOOL_ROUNDS`, default `5`) prevents infinite tool-calling loops.
 
-## 🧪 Testing
+## Testing
 
 Run offline unit tests (no API key required):
 
@@ -143,7 +143,7 @@ Run the live model smoke test:
 .\.venv\Scripts\python.exe live_test.py
 ```
 
-## 📌 Sample Output
+## Sample Output
 
 The application displays:
 
@@ -153,7 +153,7 @@ The application displays:
 - Tool results
 - Drafted customer support reply
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I learned:
 
@@ -163,7 +163,7 @@ Through this project, I learned:
 - How to handle customer support workflows using AI.
 - How to implement safety limits and offline tests.
 
-## 💼 Internship
+## Internship
 
 This project was built during the remote [AI Engineer Internship](https://www.skill-me-intern.in/internships/ai-engineer) at [SkillMe](https://www.skill-me-intern.in/).
 
@@ -177,7 +177,7 @@ https://www.skill-me-intern.in/portfolio.html?student_id=3741
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Kishan Srivastava**
 
