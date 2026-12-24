@@ -36,23 +36,24 @@ Set `LLM_API_KEY`, `LLM_MODEL`, and `LLM_BASE_URL`.
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -t . -v
 ```
-
 ## Tools
 
-- `lookup_order(order_id)` - order status and delivery details
-- `classify_ticket_category(text)` - category classification
-- `check_refund_eligibility(order_id)` - checks refund rules
-- `escalate_to_human(reason)` - simulated human handoff
+- `lookup_order(order_id)` - order status, delivery status, and amount from mock data
+- `classify_ticket_category(text)` - keyword classification (`billing`, `shipping`, `bug`, `other`)
+- `check_refund_eligibility(order_id)` - checks refund rules without issuing a refund
+- `escalate_to_human(reason)` - simulated handoff for unclear or risky tickets
 
-The agent uses a multi-round tool-calling loop with a safety limit of 5 rounds.
+Refund rules: duplicate charges and lost parcels qualify; delivered orders qualify within 30 days; undelivered, failed-payment, and older orders don't.
+
+The agent uses a multi-round tool-calling loop and stops after `MAX_TOOL_ROUNDS` (default `5`) to prevent infinite loops.
 
 ## Internship
 
-This project was built during the remote [AI Engineer Internship](https://www.skill-me-intern.in/internships/ai-engineer) at [SkillMe](https://www.skill-me-intern.in/).
-
-Each weekly milestone was reviewed and approved by the SkillMe team.
+This project was built during the remote [AI Engineer Internship](https://www.skill-me-intern.in/internships/ai-engineer) at [SkillMe](https://www.skill-me-intern.in/). Each weekly milestone was reviewed and approved by the SkillMe team.
 
 [![SkillMe AI Engineer Internship](https://img.shields.io/static/v1?label=SkillMe&message=AI%20Engineer%20Internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=3741)
 
-**Verified Proof of Work:**  
+**Verified Proof of Work:**
+
 https://www.skill-me-intern.in/portfolio.html?student_id=3741
+
