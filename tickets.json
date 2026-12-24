@@ -1,0 +1,82 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "subject": "Charged twice",
+    "body": "I was charged twice for order ORD-1004. Please refund the extra payment.",
+    "customer_email": "aarav@example.com",
+    "order_id": "ORD-1004"
+  },
+  {
+    "ticket_id": "TKT-002",
+    "subject": "Where is my shipment?",
+    "body": "My package for ORD-1002 is very late. Tracking has not moved.",
+    "customer_email": "diya@example.com",
+    "order_id": "ORD-1002"
+  },
+  {
+    "ticket_id": "TKT-003",
+    "subject": "Order never arrived",
+    "body": "I never received order ORD-1003. I want a refund.",
+    "customer_email": "kabir@example.com",
+    "order_id": "ORD-1003"
+  },
+  {
+    "ticket_id": "TKT-004",
+    "subject": "Damaged product",
+    "body": "The lamp in order ORD-1006 arrived broken. Please give me my money back.",
+    "customer_email": "meera@example.com",
+    "order_id": "ORD-1006"
+  },
+  {
+    "ticket_id": "TKT-005",
+    "subject": "Refund request",
+    "body": "I no longer like the shoes from ORD-1005 and would like a refund.",
+    "customer_email": "rohan@example.com",
+    "order_id": "ORD-1005"
+  },
+  {
+    "ticket_id": "TKT-006",
+    "subject": "Money debited, order failed",
+    "body": "Payment failed for ORD-1007 but money was debited from my account.",
+    "customer_email": "sara@example.com",
+    "order_id": "ORD-1007"
+  },
+  {
+    "ticket_id": "TKT-007",
+    "subject": "App crashes at checkout",
+    "body": "The app crashes with an error whenever I open the cart. No payment was made.",
+    "customer_email": "vivaan@example.com"
+  },
+  {
+    "ticket_id": "TKT-008",
+    "subject": "Cannot log in",
+    "body": "The login button on the website is not working in my browser.",
+    "customer_email": "anaya@example.com"
+  },
+  {
+    "ticket_id": "TKT-009",
+    "subject": "Gift wrapping",
+    "body": "Do you offer gift wrapping and international service?",
+    "customer_email": "ishaan@example.com"
+  },
+  {
+    "ticket_id": "TKT-010",
+    "subject": "Delivery date",
+    "body": "When will order ORD-1008 be delivered?",
+    "customer_email": "zoya@example.com",
+    "order_id": "ORD-1008"
+  },
+  {
+    "ticket_id": "TKT-011",
+    "subject": "Refund for my purchase",
+    "body": "Please refund the item I bought last week. I forgot the order number.",
+    "customer_email": "arjun@example.com"
+  },
+  {
+    "ticket_id": "TKT-012",
+    "subject": "Return and refund",
+    "body": "I want to return the kettle from ORD-1001 and get a refund.",
+    "customer_email": "nisha@example.com",
+    "order_id": "ORD-1001"
+  }
+]
